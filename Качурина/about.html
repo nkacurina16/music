@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Об авторе | Личный плейлист</title>
+    <style>
+        :root {
+            --bg-color: #f4f6fb; --main-text: #3b3a4a; 
+            --accent-blue: #a4c4e8; --accent-purple: #c2b2de; --accent-hover: #9b88c4;
+            --card-bg: #ffffff; --nav-bg: #e6e9f5;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.7; margin: 0; padding: 0; background-color: var(--bg-color); color: var(--main-text); }
+        header, footer { background-color: var(--nav-bg); text-align: center; padding: 1.5rem 1rem; }
+        header h1 { margin: 0 0 10px 0; font-weight: 400; letter-spacing: 2px; color: #2f2d3d; }
+        nav ul { list-style: none; padding: 0; display: flex; justify-content: center; gap: 30px; margin: 0; }
+        nav a { color: var(--main-text); text-decoration: none; font-weight: 600; transition: color 0.3s; }
+        nav a:hover { color: var(--accent-hover); }
+        main { max-width: 850px; margin: 30px auto; background: var(--card-bg); padding: 30px 40px; border-radius: 20px; box-shadow: 0 8px 25px rgba(164, 196, 232, 0.15); }
+        
+        .contact { background: #f4f2fb; padding: 20px; border-radius: 15px; margin-top: 30px; border: 1px dashed var(--accent-blue); text-align: center; }
+        .contact a { color: var(--accent-hover); font-weight: bold; text-decoration: none; }
+        .contact a:hover { text-decoration: underline; color: #7a64a3; }
+        ol { padding-left: 20px; }
+        ol li { margin-bottom: 10px; }
+        ul.sources { padding-left: 20px; }
+        ul.sources li { margin-bottom: 8px; }
+        a { color: #7a64a3; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Об авторе</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="materials.html">Разбор треков</a></li>
+                <li><a href="about.html">Об авторе</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div style="display: flex; align-items: flex-start; gap: 25px; flex-wrap: wrap;">
+                
+                <!-- Фото (аватарка) -->
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/037/137/405/small_2x/girl-with-headphones-listening-music-free-vector.jpg" 
+                     alt="Девушка в наушниках слушает музыку" 
+                     width="200" height="200" 
+                     style="border-radius: 50%; object-fit: cover; box-shadow: 0 4px 15px rgba(164, 196, 232, 0.3); border: 3px solid #fff;">
+                
+                <div style="flex: 1; min-width: 250px;">
+                    <h2>Привет, меня зовут Надежда!</h2>
+                    <p>Я меломан и студентка. Этот сайт создан в рамках учебного задания по дисциплине «WEB технологии». Я решила не брать абстрактные жанры, а собрать здесь то, что действительно слушаю каждый день. Мне нравится, как современная музыка умеет быть одновременно простой и глубокой.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <section>
+            <h2>Как я собирала этот плейлист</h2>
+            <!-- Нумерованный список -->
+            <ol>
+                <li><strong>Анализ прослушиваний:</strong> Заглянула в свою статистику и выделила самых часто проигрываемых исполнителей (MACAN и Kambulat лидируют).</li>
+                <li><strong>Группировка по эмоциям:</strong> Разделила треки не по жанрам, а по тому, что они заставляют чувствовать (драйв, грусть, желание танцевать).</li>
+                <li><strong>Поиск визуала:</strong> Подобрала нежные голубые и фиолетовые цвета для сайта, чтобы они создавали мечтательную атмосферу.</li>
+                <li><strong>Верстка:</strong> Написала код для страниц, используя все нужные теги для таблиц и списков.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Где я слушаю музыку</h2>
+            <p>Если вы тоже ищете новые треки в похожих жанрах, вот платформы, которыми пользуюсь я:</p>
+            <ul class="sources">
+                <li><a href="https://music.yandex.ru" target="_blank">Яндекс Музыка</a> — здесь лучшие алгоритмы рекомендаций для русского рэпа и попа.</li>
+                <li><a href="https://vk.com/music" target="_blank">ВКонтакте Музыка</a> — отличная площадка, где можно найти редкие треки, ремиксы и удобно слушать всё в любимой соцсети.</li>
+            </ul>
+        </section>
+
+        <!-- Микроформат hCard -->
+        <aside class="contact vcard">
+            <h2>Обратная связь</h2>
+            <p>Хотите порекомендовать трек, который вам нравится?<br> 
+            Пишите мне: <a href="mailto:nkacurina88@gmail.com" class="email">nkacurina88@gmail.com</a></p>
+            <p>Меня зовут <span class="fn">Надежда</span>, я автор этого проекта.</p>
+        </aside>
+
+        <!-- Микроформат hRecipe -->
+        <section class="hrecipe" style="background: #f8f5fd; padding: 20px; border-radius: 15px; margin-top: 30px; border-left: 5px solid var(--accent-purple);">
+            <h3 class="fn">Рецепт идеального вечера</h3>
+            <p>Ингредиенты:</p>
+            <ul>
+                <li class="ingredient">1 пара удобных наушников</li>
+                <li class="ingredient">Плейлист с любимыми треками</li>
+                <li class="ingredient">Чашка горячего чая</li>
+            </ul>
+            <p class="instructions">Включите музыку, наденьте наушники и наслаждайтесь спокойствием.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026. Творческий проект по HTML. Музыка, которая рядом.</p>
+    </footer>
+
+</body>
+</html>

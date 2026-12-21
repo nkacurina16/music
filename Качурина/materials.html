@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Разбор треков | Личный плейлист</title>
+    <style>
+        :root {
+            --bg-color: #f4f6fb; --main-text: #3b3a4a; 
+            --accent-blue: #a4c4e8; --accent-purple: #c2b2de; --accent-hover: #9b88c4;
+            --card-bg: #ffffff; --nav-bg: #e6e9f5; 
+            --table-border: #e0e3ef;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.7; margin: 0; padding: 0; background-color: var(--bg-color); color: var(--main-text); }
+        header, footer { background-color: var(--nav-bg); text-align: center; padding: 1.5rem 1rem; }
+        header h1 { margin: 0 0 10px 0; font-weight: 400; letter-spacing: 2px; color: #2f2d3d; }
+        nav ul { list-style: none; padding: 0; display: flex; justify-content: center; gap: 30px; margin: 0; }
+        nav a { color: var(--main-text); text-decoration: none; font-weight: 600; transition: color 0.3s; }
+        nav a:hover { color: var(--accent-hover); }
+        main { max-width: 850px; margin: 30px auto; background: var(--card-bg); padding: 30px 40px; border-radius: 20px; box-shadow: 0 8px 25px rgba(164, 196, 232, 0.15); }
+        
+        table { width: 100%; border-collapse: collapse; margin: 25px 0; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(194, 178, 222, 0.1); }
+        th, td { border: 1px solid var(--table-border); padding: 12px 15px; text-align: left; }
+        th { background-color: #ebe9f5; color: #3b3a4a; font-weight: 600; }
+        tbody tr:nth-child(even) { background-color: #fafafe; }
+        caption { font-size: 1.2em; font-weight: 600; margin-bottom: 15px; text-align: center; color: #2f2d3d; }
+        
+        blockquote { background: #f4f2fb; border-left: 5px solid var(--accent-blue); margin: 30px 0; padding: 20px; border-radius: 0 15px 15px 0; font-style: italic; color: #4a445c; }
+        figure { text-align: center; margin: 30px 0; }
+        figcaption { font-size: 0.9em; color: #7a7a8c; margin-top: 10px; font-style: italic; }
+        
+        dl { background: #f8f8fc; padding: 20px; border-radius: 15px; border: 1px solid #ebe9f5; }
+        dt { font-weight: bold; color: #4a445c; margin-top: 15px; }
+        dd { margin-left: 0; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Разбор треков</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="materials.html">Разбор треков</a></li>
+                <li><a href="about.html">Об авторе</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h2>Сравнение моих любимых вайбов</h2>
+            <p>В таблице ниже я разложила популярные настроения из своего плейлиста по полочкам. Темп (BPM) указан примерно, так как в современных треках он часто меняется.</p>
+
+            <!-- Таблица с colspan, rowspan, thead, tbody и tfoot -->
+            <table>
+                <caption>Характеристики музыкальных настроений</caption>
+                <thead>
+                    <tr>
+                        <th colspan="4">Сравнение жанров и исполнителей</th>
+                    </tr>
+                    <tr>
+                        <th>Настроение</th>
+                        <th>Примеры исполнителей</th>
+                        <th>Характер звучания</th>
+                        <th>Когда включать</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">Активное</td>
+                        <td>MACAN; Jah Khalib; Miyagi; МОТ</td>
+                        <td>Плотные биты, мелодичный рэп</td>
+                        <td>Когда нужно взбодриться, зарядиться мотивацией или добавить динамики в обычный день</td>
+                    </tr>
+                    <tr>
+                        <td>ANNA ASTI; Navai</td>
+                        <td>Танцевальный поп, мощные припевы</td>
+                        <td>Чтобы поднять настроение, выпустить эмоции или устроить танцы дома</td>
+                    </tr>
+                    <tr>
+                        <td>Спокойное</td>
+                        <td>Kambulat; Isko; Andro</td>
+                        <td>Атмосферные аранжировки, мягкий вокал</td>
+                        <td>Для спокойного отдыха, чтения или уютных моментов наедине с собой</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4" style="text-align: center; font-weight: bold; background-color: #f8f5fd;">Итого: 3 музыкальных настроения, 9 исполнителей</td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <h2>Мини-словарь терминов</h2>
+            <dl>
+                <dt><strong>Лиричный рэп</strong></dt>
+                <dd>Направление в хип-хопе, где упор делается не на агрессивную читку, а на мелодичность, глубокие тексты и атмосферу. Яркие представители в плейлисте: MACAN, Miyagi, МОТ.</dd>
+                
+                <dt><strong>Поп-меланхолия</strong></dt>
+                <dd>Современный жанр, где танцевальный бит сочетается с драматичным, грустным текстом о потерянной любви. Отличный пример — треки ANNA ASTI и Navai.</dd>
+                
+                <dt><strong>Атмосферный инди</strong></dt>
+                <dd>Музыка с минималистичной аранжировкой, тихим вокалом и ощущением уюта. В моем плейлисте это проявляется в творчестве Isko, Andro и Kambulat.</dd>
+            </dl>
+
+            <h2>Мысли о музыке</h2>
+            <blockquote>
+                <p>«Музыка — это то, что остаётся с тобой, когда слова заканчиваются. Она умеет лечить то, о чём мы боимся говорить вслух».</p>
+                <cite>— Из личных наблюдений автора</cite>
+            </blockquote>
+
+            <h2>Эстетика звука</h2>
+            <figure>
+                <img src="https://sun9-9.vkuserphoto.ru/s/v1/ig2/B2Co9ZN4dwgQuqZmvsCpxFCdUt1hA-1IQUA6sEGkwh6R05suMcO81oL_v-MydSgOuOE2V4lpFTD8W7yxd8J7ZmnIME8D-g.jpg?quality=95&as=32x28,48x43,72x64,108x96,160x142,240x213,360x319,480x425,540x478,640x567,720x638,1080x957,1280x1134,1440x1276,2560x2268&from=bu&cs=2560x0" 
+                     alt="Наушники на клавиатуре" 
+                     width="420" height="280" loading="lazy"
+                     style="width: 100%; max-width: 420px; height: auto; display: block; margin: 0 auto; border-radius: 15px; box-shadow: 0 4px 15px rgba(164, 196, 232, 0.2);">
+                <figcaption>Хорошая музыка и любимые треки создают особое пространство для отдыха и мыслей. <br><em style="font-size: 0.9em; color: #7a7a8c;">Изображение сохранено в формате JPEG для оптимального баланса качества и веса файла.</em></figcaption>
+            </figure>
+
+            <h2>Видеоматериалы</h2>
+            
+            <!-- Локальное видео -->
+           <figure style="margin: 30px 0; text-align: center;">
+                <video controls width="100%" style="max-width: 560px; border-radius: 15px; box-shadow: 0 8px 25px rgba(164, 196, 232, 0.3); border: 2px solid #fff;">
+                    <!-- Укажите здесь имя вашего файла -->
+                    <source src="audio/macan-video.mp4" type="video/mp4">
+                    <source src="audio/macan-video.mp4" type="video/ogg">
+                    Ваш браузер не поддерживает видеоэлемент.
+                </video>
+                
+                <figcaption style="margin-top: 15px; padding: 15px 20px; background: #f8f5fd; border-radius: 15px; border-left: 5px solid var(--accent-purple); text-align: left; max-width: 520px; margin-inline: auto; box-shadow: 0 4px 15px rgba(164, 196, 232, 0.1);">
+                    <span style="font-weight: bold; color: #4a445c; font-size: 1.1em; display: block; margin-bottom: 5px;">MACAN, Три дня дождя — «Здравствуй»</span>
+                    <span style="font-size: 0.9em; color: #7a7a8c;">Этот трек — идеальный пример глубокого и эмоционального поп-рэпа. Он передает чувства, которые знакомы каждому, и отлично подходит для размышлений в одиночестве.</span>
+                </figcaption>
+            </figure>
+
+            <!-- Локальный фрейм -->
+            <h2>Дополнительная информация</h2>
+            <p>Вы можете переключать содержимое прямо внутри этого окна:</p>
+            
+            <div style="margin-bottom: 10px;">
+                <a href="info.html" target="myFrame" style="margin-right: 15px; font-weight: bold;">Факт о музыке</a>
+                <a href="info2.html" target="myFrame" style="font-weight: bold;">Мой Топ-3 трека</a>
+            </div>
+
+            <!-- Обновленный фрейм -->
+            <iframe name="myFrame" src="info.html" title="Интерактивное окно с информацией" style="width: 100%; height: 320px; border: 1px solid var(--accent-blue); border-radius: 10px; background: #fff;" scrolling="no"></iframe>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2026. Творческий проект по HTML. Музыка, которая рядом.</p>
+    </footer>
+
+</body>
+</html>
